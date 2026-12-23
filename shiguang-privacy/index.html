@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 · 拾光手账日记</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f2ec; color: #2c251e; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif; line-height: 1.75; }
+  .wrap { max-width: 840px; margin: 0 auto; padding: 40px 20px 64px; }
+  .card { background: #ffffff; border: 1px solid #e8e0d4; border-radius: 16px; padding: 32px 34px; box-shadow: 0 8px 28px rgba(90, 62, 32, 0.06); }
+  h1 { font-size: 26px; margin: 0 0 6px; color: #6b4226; }
+  .meta { color: #7c6d5f; font-size: 13px; margin-bottom: 26px; }
+  h2 { font-size: 17px; margin: 26px 0 8px; color: #6b4226; }
+  p, li { font-size: 14.5px; color: #3d342b; }
+  ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  code { background: #f6efe6; padding: 1px 5px; border-radius: 4px; font-size: 13px; word-break: break-all; }
+  .note { background: #fbf3e8; border-left: 3px solid #c87d3a; padding: 12px 14px; border-radius: 8px; margin: 16px 0; font-size: 14px; }
+  .lang { margin-top: 38px; padding-top: 28px; border-top: 1px dashed #d9cbb8; }
+  a { color: #a45f24; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>隐私政策</h1>
+    <div class="meta">应用名称：拾光手账日记 · 包名：com.shiguangdiary.app<br>开发者：王继齐 · 更新日期：2026年12月24日 · 生效日期：2026年12月24日</div>
+
+    <div class="note">核心说明：本应用以端侧本地记录为主，无需注册账号、无广告、无内购，不含任何第三方统计、广告或推送 SDK。您的日记正文、配图、心情、标签与位置均保存在设备本地加密数据库与应用沙箱中。开发者没有自有服务器，不收集、不上传您的日记内容。地图底图、附近地点与地点检索由华为地图服务（Map Kit）提供；跨设备草稿续写仅在您主动发起时于同一华为账号的可信设备间点对点进行。</div>
+
+    <p>本应用「拾光手账日记」（包名：<code>com.shiguangdiary.app</code>，以下简称“本应用”）由 <strong>王继齐</strong>（以下简称“开发者”或“我们”）开发并运营。我们重视您的隐私与个人信息安全，本政策说明您使用本应用时涉及的信息处理、权限使用、第三方服务与您的权利。</p>
+
+    <h2>一、我们处理的信息及用途</h2>
+    <ul>
+      <li><strong>日记与手账内容（仅本地存储）：</strong>您主动创建或编辑的标题、正文、心情、天气、标签、待办事项、文件夹分类与昵称，均存储在设备本地加密关系型数据库（<code>encrypt: true</code>）中，不会上传至开发者服务器。</li>
+      <li><strong>图片与文件（系统选择器授权）：</strong>添加配图时调用系统图片选择器（Photo Picker），仅获取您主动选中的图片副本并复制到应用沙箱持久化保存，不申请相册读取或存储权限；导出纯文本、Markdown、ZIP 备份或恢复备份时均通过系统文件选择器由您指定位置，本应用不扫描其他文件。</li>
+      <li><strong>位置信息（仅使用时处理）：</strong>当您主动点击「记录位置」「使用当前位置」或进入位置选择面板时，本应用通过系统定位能力获取当前经纬度并做逆地理编码（显示地点名称），经纬度与地点名仅作为日记属性保存在本地。您也可以不授予定位权限，改用关键字搜索地点或直接写无位置日记。足迹地图页面仅将本地日记中的坐标作为标针显示在本地地图上，不对外上传。</li>
+      <li><strong>日历事件（仅写入用户指定内容）：</strong>当您主动将日记中以 <code>#待办</code> 开头的行同步到系统日历时，本应用向您本机系统日历写入相应的待办事件。本应用仅申请写入日历权限，不读取您系统日历中的其他日程内容。</li>
+      <li><strong>PIN 锁与生物识别：</strong>应用锁密码保存在本地用于校验解锁；人脸/指纹解锁调用 HarmonyOS 系统生物认证能力，本应用仅接收系统返回的认证结果（成功/失败），不接触、不采集、不存储任何指纹或面部特征原始数据。</li>
+      <li><strong>分布式草稿续写（用户主动发起）：</strong>「分布式续写」功能通过鸿蒙系统软总线能力，仅在您主动创建会话或输入会话 ID 加入会话时，在处于同一局域网/可信组网且登录同一华为账号的设备之间点对点传输您正在编辑的草稿字段，不经过开发者或第三方云端服务器。</li>
+    </ul>
+
+    <h2>二、网络连接与第三方服务说明</h2>
+    <p>本应用声明 <code>ohos.permission.INTERNET</code>（网络访问权限），<strong>仅用于调用华为地图服务（Map Kit）</strong>：加载足迹地图的地图瓦片与底图数据，以及在您使用位置面板时执行附近地点检索（nearbySearch）和关键字地点搜索（searchByText）。</p>
+    <ul>
+      <li><strong>地图与地点服务（华为 Map Kit / Location Kit）：</strong>当您使用地图浏览、附近地点或关键字搜索功能时，设备会向华为地图服务发送必要的地图渲染请求、查询关键字或检索中心坐标，以便返回地图底图与公开 POI（兴趣点）结果。该类服务由华为作为独立处理方依其隐私政策提供，我们建议您参阅《华为地图隐私声明》与华为消费者隐私政策。若地图服务不可用或无网络，应用会尝试回退到系统地理编码，其余本地记日记功能不受影响。</li>
+      <li><strong>无其他第三方 SDK：</strong>本应用未集成任何第三方统计分析、广告、推送、崩溃上报、社交登录或支付 SDK。除上述华为系统地图/定位能力外，本应用不向任何第三方共享、转让或公开披露您的个人信息，也不会将您的日记正文发送给地图服务。</li>
+    </ul>
+
+    <h2>三、权限清单及用途对照</h2>
+    <p>本应用 <code>module.json5</code> 仅声明以下 5 项权限，均在您使用对应功能时生效：</p>
+    <ul>
+      <li><code>ohos.permission.INTERNET</code>：联网加载华为地图底图及搜索地点 POI（系统授权）。</li>
+      <li><code>ohos.permission.LOCATION</code>、<code>ohos.permission.APPROXIMATELY_LOCATION</code>：在写日记、选择位置与足迹地图中获取当前位置用于定位与附近地点推荐（运行时授权，仅前台使用时）。拒绝后仍可正常记录、编辑、查看、备份日记。</li>
+      <li><code>ohos.permission.WRITE_CALENDAR</code>：仅在您主动触发 <code>#待办</code> 同步系统日历时写入待办事件（运行时授权）。</li>
+      <li><code>ohos.permission.DISTRIBUTED_DATASYNC</code>：仅在您主动发起或加入「分布式续写」会话时，在同一华为账号可信设备间同步草稿（运行时授权）。</li>
+    </ul>
+    <p>您可随时在系统「设置 → 应用和元服务 → 拾光手账日记 → 权限管理」中撤回上述可撤销权限。撤回后对应联网地图、定位或日历写入功能将无法使用，但不影响本地日记的记录、编辑、回顾与备份导出。</p>
+
+    <h2>四、信息的存储、安全与删除</h2>
+    <ul>
+      <li><strong>本地加密存储：</strong>所有日记数据保存在本机应用沙箱内的加密数据库中，配图复制到应用沙箱目录，受 HarmonyOS 应用沙箱隔离机制保护。</li>
+      <li><strong>无云端留存：</strong>开发者不运营后端服务器，不建立您的云端个人档案，因此不存在开发者服务器上的数据副本。</li>
+      <li><strong>导出与备份：</strong>您可在「数据管理」中自行导出 TXT、Markdown 或 ZIP 备份到您指定的位置。导出到外部目录的文件不受应用沙箱保护，请注意妥善保管并在不需要时自行删除。</li>
+      <li><strong>删除方式：</strong>您可在应用内编辑页点击「删除这篇日记」逐篇删除（同步清理关联配图），或在「数据管理」中清理/覆盖数据；<strong>卸载应用将删除本机保存的全部应用数据（含本地数据库与沙箱图片）</strong>。</li>
+    </ul>
+
+    <h2>五、未成年人保护</h2>
+    <p>本应用面向普通日记记录人群，不主动面向 14 周岁以下儿童提供服务，也不会刻意收集未成年人的个人信息。由于日记数据默认保存在本机，未成年人在监护人指导下进行纯本地记录时，个人信息不会上传至开发者服务器。若监护人发现本机存有不适宜的位置或图片信息，可直接在应用内删除。</p>
+
+    <h2>六、政策更新与联系方式</h2>
+    <p>当本政策发生实质性变更（如新增权限或新增联网功能）时，我们会更新本页顶部的更新日期并通过应用内或商店更新说明告知您。如果您对本隐私政策有任何疑问、意见或建议，或希望就个人信息保护事宜联系我们，请通过以下方式联系：</p>
+    <ul>
+      <li>开发者：王继齐</li>
+      <li>联系邮箱：<a href="mailto:ranlove99@126.com">ranlove99@126.com</a></li>
+    </ul>
+
+    <div class="lang">
+      <h1>Privacy Policy (English)</h1>
+      <div class="meta">App: Shiguang Diary (拾光手账日记) · Package: com.shiguangdiary.app<br>Developer: Wang Jiqi (王继齐) · Effective &amp; Last updated: December 24, 2026</div>
+
+      <div class="note">Summary: Shiguang Diary is a local-first journaling app. No account registration, no ads, no in-app purchases, and no third-party analytics or ad SDKs. Your diary entries, photos, moods, tags and locations are stored in an encrypted local database and the app sandbox on your device. The developer operates no personal data servers.</div>
+
+      <h2>1. Information We Process</h2>
+      <ul>
+        <li><strong>Diary content (local only):</strong> Titles, text, moods, weather, tags, todos, folders and your nickname are stored solely in an encrypted on-device database.</li>
+        <li><strong>Photos &amp; files (user-selected):</strong> Photos are added via the system Photo Picker (no photo-library permission required) and copied into the app sandbox. Backup export/import uses the system File Picker for locations you explicitly choose.</li>
+        <li><strong>Location (in-use only):</strong> When you tap "record current location" or open the location picker, the app obtains your coordinates via system location services and reverse geocoding. Coordinates and place names are saved locally with your diary entry and used only to render pins on your local footprint map. Keyword place searches also return locations you pick manually. You can deny location permission and still write diaries or search places by keyword.</li>
+        <li><strong>Calendar (write-only for #todo):</strong> Only when you choose to sync lines starting with <code>#待办</code> to your calendar does the app write those todo events to the system calendar. We do not request permission to read your other calendar events.</li>
+        <li><strong>App lock &amp; biometrics:</strong> PIN verification is done locally. Face/fingerprint unlock uses HarmonyOS system biometric authentication; the app receives only pass/fail results and never accesses biometric templates.</li>
+        <li><strong>Distributed draft continuation:</strong> When you explicitly start or join a continuation session, draft fields are exchanged peer-to-peer via HarmonyOS soft bus between trusted devices signed into the same Huawei ID. Data does not pass through developer servers.</li>
+      </ul>
+
+      <h2>2. Network Access &amp; Map Service</h2>
+      <p>The app declares <code>ohos.permission.INTERNET</code> <strong>solely for Huawei Map Kit</strong> (loading map tiles/base maps on the footprint map page, and nearby/keyword POI search in the location picker). When you use these map features, your device sends map rendering requests, search keywords, or search-center coordinates to Huawei's map service to return map images and public POI data. We never send your diary text to the map service. Huawei processes such map requests under Huawei's own privacy policy. The app integrates no other third-party SDKs for ads, analytics, push, crash reporting, login, or payment.</p>
+
+      <h2>3. Permission Mapping</h2>
+      <ul>
+        <li><code>ohos.permission.INTERNET</code>: Map tiles and POI search (system-granted).</li>
+        <li><code>ohos.permission.LOCATION</code>, <code>ohos.permission.APPROXIMATELY_LOCATION</code>: Current position for diary location tagging and nearby POI suggestions (user-granted, foreground use only).</li>
+        <li><code>ohos.permission.WRITE_CALENDAR</code>: Writing user-initiated #todo items to the system calendar (user-granted).</li>
+        <li><code>ohos.permission.DISTRIBUTED_DATASYNC</code>: Cross-device draft continuation initiated by you (user-granted).</li>
+      </ul>
+      <p>You may revoke these permissions anytime in system Settings &gt; Apps &gt; Shiguang Diary &gt; Permissions. Revocation disables only the corresponding map/location/calendar features and never affects local journaling.</p>
+
+      <h2>4. Storage, Retention &amp; Deletion</h2>
+      <ul>
+        <li>All diary records reside in the on-device encrypted database and app sandbox, protected by HarmonyOS sandbox isolation. We keep no cloud copies.</li>
+        <li>Files you export to external folders (TXT, Markdown, ZIP) are outside the sandbox—please store and delete them as you see fit.</li>
+        <li>You can delete individual entries in the editor (associated sandbox photos are removed too), or clear/uninstall the app. <strong>Uninstalling permanently removes all local app data.</strong></li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>This app is intended for general journaling audiences and does not knowingly collect personal information from children under 14. Because entries stay on-device, local use does not upload children's entries to any developer server.</p>
+
+      <h2>6. Contact</h2>
+      <p>Developer: Wang Jiqi (王继齐) · Email: <a href="mailto:ranlove99@126.com">ranlove99@126.com</a></p>
+    </div>
+  </div>
+</div>
+</body>
+</html>
