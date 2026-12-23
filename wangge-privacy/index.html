@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 · 王哥英语阅读器</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f3ee; color: #1c2b33; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif; line-height: 1.75; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 40px 20px 64px; }
+  .card { background: #ffffff; border: 1px solid #e6e1d6; border-radius: 16px; padding: 32px 34px; box-shadow: 0 8px 28px rgba(18, 38, 48, 0.06); }
+  h1 { font-size: 26px; margin: 0 0 6px; color: #0f2a3a; }
+  .meta { color: #5f707a; font-size: 13px; margin-bottom: 26px; }
+  h2 { font-size: 17px; margin: 26px 0 8px; color: #0f2a3a; }
+  p, li { font-size: 14.5px; color: #263842; }
+  ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  .note { background: #f0faf8; border-left: 3px solid #1aa79c; padding: 12px 14px; border-radius: 8px; margin: 16px 0; font-size: 14px; }
+  .footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #eee8dc; color: #6b7a83; font-size: 13px; }
+  .lang { margin-top: 34px; padding-top: 26px; border-top: 1px dashed #ddd6c8; }
+  a { color: #0e7f78; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>隐私政策</h1>
+    <div class="meta">应用名称：王哥英语阅读器 · 包名：com.wangge.englishreader<br>更新日期：2026年12月23日 · 生效日期：2026年12月23日</div>
+
+    <div class="note">核心说明：本应用以本地离线使用为主，无需注册账号、不接入互联网、不申请网络权限、不收集任何个人信息，不含第三方统计/广告/推送 SDK。仅在您主动开启「跨设备续读」时，通过鸿蒙系统分布式能力在同一账号的可信设备间同步阅读进度与生词本；听书功能仅在切后台或锁屏时申请后台持续运行以保持朗读。所有数据均保存在设备本地或可信设备之间，不经过我们的服务器。</div>
+
+    <p>本应用「王哥英语阅读器」（包名：com.wangge.englishreader，以下简称“本应用”）由 <strong>王继齐</strong>（以下简称“我们”）开发并运营。我们非常重视您的个人信息保护，本政策说明您在使用本应用时涉及的信息处理方式。</p>
+
+    <h2>一、信息收集与使用</h2>
+    <ul>
+      <li><strong>不收集个人信息：</strong>本应用没有账号体系，不读取也不上传手机号、邮箱、设备标识、位置、通讯录、相机、麦克风、相册或存储空间中的个人文件，不进行用户画像或个性化广告推送。</li>
+      <li><strong>仅本地保存的业务数据：</strong>阅读进度、生词本、复习记忆状态、阅读统计与勋章、阅读设置、单词笔记与摘录，均保存在本机应用首选项（PersistentStorage）中；您导入的 TXT/EPUB 正文保存在本机应用沙箱目录中。</li>
+      <li><strong>文件导入与导出：</strong>导入 TXT/EPUB 书籍、导出 Anki CSV、导出全量备份或笔记均通过系统文件选择器（DocumentViewPicker）由您主动指定文件，系统临时授权访问，本应用不申请任何存储/相册权限。</li>
+      <li><strong>语音朗读（TTS）：</strong>听书与单词发音调用 HarmonyOS 系统 Core Speech Kit 端侧能力，朗读内容不上传至服务器。</li>
+    </ul>
+
+    <h2>二、第三方 SDK 与信息共享</h2>
+    <p>本应用未集成任何第三方统计分析、广告、推送、崩溃上报、登录或支付 SDK，不向任何第三方共享、转让或公开披露您的个人信息。跨设备同步仅通过鸿蒙操作系统自身的分布式数据管理能力在同一华为账号下的可信设备间点对点完成。</p>
+
+    <h2>三、信息存储与删除</h2>
+    <ul>
+      <li>所有数据默认仅存储在您的设备本地，应用沙箱与首选项受系统隔离保护。</li>
+      <li>您可以在应用内长按导入书籍删除正文与进度，在生词本中删除词条，或随时关闭书架/设置中的「跨设备续读」开关以停止同步。</li>
+      <li><strong>卸载应用将删除本机保存的全部应用数据</strong>；若您已导出文件到设备其他目录（如 CSV 或备份文件），可在导出位置自行删除。</li>
+    </ul>
+
+    <h2>四、权限说明</h2>
+    <p>本应用 <code>module.json5</code> 仅声明以下两项权限，与隐私说明完全一致，除此之外无任何权限（特别是不含 ohos.permission.INTERNET 网络权限、相机、位置、通讯录、麦克风、相册/存储权限）：<br>
+      1. <strong>ohos.permission.KEEP_BACKGROUND_RUNNING</strong>（后台保活，系统授权）：配合 audioPlayback 后台模式，仅用于您使用「听书」朗读时切到后台或锁屏后持续播放语音；不采集任何信息。可在系统设置中关闭该应用的后台活动。<br>
+      2. <strong>ohos.permission.DISTRIBUTED_DATASYNC</strong>（分布式数据同步，敏感权限，运行时用户授权）：仅当您主动点击开启「跨设备续读」功能时才会向系统请求授权（默认关闭，不点击则不弹窗）。用于在同一华为账号的可信组网设备间同步阅读进度、生词本、笔记与复习状态，不连接互联网、不经过第三方服务器。拒绝授权不影响本机阅读、查词、背单词等全部核心功能。</p>
+
+    <h2>五、未成年人保护</h2>
+    <p>本应用面向普通英语阅读与学习人群，不主动面向 14 周岁以下儿童提供服务，也不知情收集任何未成年人的个人信息。由于本应用不收集任何个人信息，未成年人在监护人指导下使用本机阅读功能不会产生个人信息上传风险。</p>
+
+    <h2>六、政策更新</h2>
+    <p>如本政策发生更新，我们会在应用内及本页面公示更新后的内容，并同步更新上述日期。</p>
+
+    <h2>七、联系我们</h2>
+    <p>开发者：王继齐<br>联系邮箱：ranlove99@126.com<br>如您对本政策或个人信息处理有任何疑问、意见或投诉，请通过上述邮箱联系我们，我们会在 15 个工作日内回复。</p>
+
+    <div class="lang">
+      <h1>Privacy Policy</h1>
+      <div class="meta">App: WangGe English Reader · Bundle name: com.wangge.englishreader<br>Last updated: December 23, 2026 · Effective date: December 23, 2026</div>
+      <div class="note">Summary: This app is designed for offline local use. It requires no account registration, makes no internet requests, requests no network permission, collects no personal information, and integrates no third-party analytics, advertising, or push SDKs. Only when you voluntarily enable Cross-Device Continue Reading does HarmonyOS distributed capability sync reading progress and vocabulary between trusted devices under your own account. Background playback is used solely for audiobook reading when backgrounded or locked. All data stays on your device(s) and never passes through our servers.</div>
+      <p>WangGe English Reader (bundle name: com.wangge.englishreader, the “App”) is developed and operated by <strong>Wang Jiqi</strong> (“we”, “us”). We take your privacy seriously. This policy explains how information is handled when you use the App.</p>
+      <h2>1. Information Collection and Use</h2>
+      <ul>
+        <li><strong>No personal information collected:</strong> The App has no account system and does not read or upload phone numbers, email addresses, device identifiers, location, contacts, camera, microphone, photo library, or personal files. No profiling or personalized advertising is performed.</li>
+      <li><strong>Locally stored app data:</strong> Reading progress, vocabulary lists, spaced-repetition states, reading statistics and badges, reading settings, word notes, and excerpts are stored locally in app preferences (PersistentStorage). Books you import (TXT/EPUB) are stored in the app sandbox.</li>
+      <li><strong>File import and export:</strong> Importing TXT/EPUB books and exporting Anki CSV, backups, or notes are completed via the system file picker (DocumentViewPicker) at your explicit selection; the system grants temporary URI access and the App requests no storage or photo permissions.</li>
+      <li><strong>Text-to-Speech (TTS):</strong> Audiobook and word pronunciation use the on-device HarmonyOS Core Speech Kit. Read-aloud text is not uploaded to any server.</li>
+      </ul>
+      <h2>2. Third-Party SDKs and Sharing</h2>
+      <p>The App integrates no third-party analytics, advertising, push, crash-reporting, login, or payment SDKs and does not share, transfer, or disclose personal information to third parties. Cross-device sync relies solely on the HarmonyOS distributed data management capability between trusted devices under your own Huawei account.</p>
+      <h2>3. Storage and Deletion</h2>
+      <ul>
+        <li>All data is stored locally on your device by default and protected by system app-sandbox and preference isolation.</li>
+      <li>You may delete imported books and their progress via long-press on the bookshelf, delete entries in Vocabulary, or turn off Cross-Device Continue Reading at any time.</li>
+      <li><strong>Uninstalling the App removes all app data stored locally.</strong> Files you exported elsewhere (such as CSV exports or backups) can be deleted manually at their saved location.</li>
+      </ul>
+      <h2>4. Permissions</h2>
+      <p>The App declares only the following two permissions in module.json5, matching this policy exactly. It declares NO internet permission (ohos.permission.INTERNET), camera, location, contacts, microphone, photo, or storage permissions.<br>
+      1. <strong>ohos.permission.KEEP_BACKGROUND_RUNNING</strong> (system-granted): Used with the audioPlayback background mode solely to keep audiobook read-aloud playing when the App is in the background or the screen is locked. No information is collected. You can revoke background activity in system settings.<br>
+      2. <strong>ohos.permission.DISTRIBUTED_DATASYNC</strong> (user_grant, requested at runtime): Requested from the system only when you proactively enable Cross-Device Continue Reading (off by default). It syncs reading progress, vocabulary, notes, and review states between trusted local devices signed into the same Huawei account, without internet access or intermediate servers. Denying it does not affect offline reading, dictionary lookup, or vocabulary review on this device.</p>
+      <h2>5. Protection of Minors</h2>
+      <p>The App is intended for general English readers and learners and does not knowingly collect any personal information from minors under 14. Because the App collects no personal information at all, using its local reading features under parental guidance involves no risk of personal data upload.</p>
+      <h2>6. Policy Updates</h2>
+      <p>If this policy changes, we will publish the updated version in the App and on this page and revise the date above.</p>
+      <h2>7. Contact Us</h2>
+      <p>Developer: Wang Jiqi<br>Email: ranlove99@126.com<br>If you have any questions, comments or complaints about this policy or personal information handling, please contact us by email. We will reply within 15 working days.</p>
+    </div>
+
+    <div class="footer">© 2026 王哥英语阅读器 / WangGe English Reader</div>
+  </div>
+</div>
+</body>
+</html>
