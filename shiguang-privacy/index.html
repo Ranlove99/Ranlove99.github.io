@@ -26,9 +26,9 @@
 <div class="wrap">
   <div class="card">
     <h1>隐私政策</h1>
-    <div class="meta">应用名称：拾光手账日记 · 包名：com.shiguangdiary.app<br>开发者：王继齐 · 更新日期：2026年12月24日 · 生效日期：2026年12月24日</div>
+    <div class="meta">应用名称：拾光手账日记 · 包名：com.shiguangdiary.app<br>开发者：王继齐 · 更新日期：2026年12月25日 · 生效日期：2026年12月25日</div>
 
-    <div class="note">核心说明：本应用为<strong>纯本地离线单机应用</strong>，不声明网络访问权限（<code>ohos.permission.INTERNET</code>），不加载任何在线地图底图或联网 POI 服务，无需注册账号、无广告、无内购，不含任何第三方统计、广告或推送 SDK。您的日记正文、配图、心情、标签与位置均保存在设备本地加密数据库与应用沙箱中。开发者没有自有服务器，不收集、不上传您的日记内容。足迹地图仅按本机坐标绘制相对位置示意；跨设备草稿续写仅在您主动发起时于同一华为账号的可信设备间点对点进行。</div>
+    <div class="note">核心说明：本应用为<strong>纯本地离线单机应用</strong>，不声明网络访问权限（<code>ohos.permission.INTERNET</code>），不加载任何在线地图底图或联网 POI 服务，无需注册账号、无广告、无内购，不含任何第三方统计、广告或推送 SDK。您的日记正文、配图、心情、标签与位置均保存在设备本地加密数据库与应用沙箱中。开发者没有自有服务器，不收集、不上传您的日记内容。足迹地图以离线内置点阵示意呈现本机记录位置分布，不作为实际国界或区域属性依据；跨设备草稿续写仅在您主动发起时于同一华为账号的可信设备间点对点进行。</div>
 
     <p>本应用「拾光手账日记」（包名：<code>com.shiguangdiary.app</code>，以下简称“本应用”）由 <strong>王继齐</strong>（以下简称“开发者”或“我们”）开发并运营。我们重视您的隐私与个人信息安全，本政策说明您使用本应用时涉及的信息处理、权限使用、第三方服务与您的权利。</p>
 
@@ -36,7 +36,7 @@
     <ul>
       <li><strong>日记与手账内容（仅本地存储）：</strong>您主动创建或编辑的标题、正文、心情、天气、标签、待办事项、文件夹分类与昵称，均存储在设备本地加密关系型数据库（<code>encrypt: true</code>）中，不会上传至开发者服务器。</li>
       <li><strong>图片与文件（系统选择器授权）：</strong>添加配图时调用系统图片选择器（Photo Picker），仅获取您主动选中的图片副本并复制到应用沙箱持久化保存，不申请相册读取或存储权限；导出纯文本、Markdown、ZIP 备份或恢复备份时均通过系统文件选择器由您指定位置，本应用不扫描其他文件。</li>
-      <li><strong>位置信息（仅使用时处理）：</strong>当您主动点击「记录位置」「使用当前位置」或进入位置选择面板时，本应用通过 HarmonyOS 系统定位能力（Location Kit）获取当前经纬度，并调用系统地理编码能力解析地点名称，经纬度与地点名仅作为日记属性保存在本地。您也可以不授予定位权限，改用关键字搜索地点或直接写无位置日记。足迹页面仅将本机日记中的坐标按最小-最大线性映射绘制为「本地相对位置示意」标针（北在上，不绘制国界或行政边界、不是地理底图），不加载在线底图、不联网、不对外上传。</li>
+      <li><strong>位置信息（仅使用时处理）：</strong>当您主动点击「记录位置」「使用当前位置」或进入位置选择面板时，本应用通过 HarmonyOS 系统定位能力（Location Kit）获取当前经纬度，并调用系统地理编码能力解析地点名称，经纬度与地点名仅作为日记属性保存在本地。您也可以不授予定位权限，改用关键字搜索地点或直接写无位置日记。足迹页面使用离线内置的 2D/3D 点阵示意视图展示本机日记位置分布；您选择位置时可使用定位/搜索地点，也可填写可选手动备注（仅填备注时不记录坐标）。点阵底图与标针仅作个人足迹示意，不提供测绘、导航服务，不作为实际国界、行政区划归属或区域属性依据；不加载在线底图、不联网、不对外上传。</li>
       <li><strong>日历事件（仅写入用户指定内容）：</strong>当您主动将日记中以 <code>#待办</code> 开头的行同步到系统日历时，本应用向您本机系统日历写入相应的待办事件。本应用仅申请写入日历权限，不读取您系统日历中的其他日程内容。</li>
       <li><strong>PIN 锁与生物识别：</strong>应用锁密码保存在本地用于校验解锁；人脸/指纹解锁调用 HarmonyOS 系统生物认证能力，本应用仅接收系统返回的认证结果（成功/失败），不接触、不采集、不存储任何指纹或面部特征原始数据。</li>
       <li><strong>分布式草稿续写（用户主动发起）：</strong>「分布式续写」功能通过鸿蒙系统软总线能力，仅在您主动创建会话或输入会话 ID 加入会话时，在处于同一局域网/可信组网且登录同一华为账号的设备之间点对点传输您正在编辑的草稿字段，不经过开发者或第三方云端服务器。</li>
@@ -70,7 +70,14 @@
     <h2>五、未成年人保护</h2>
     <p>本应用面向普通日记记录人群，不主动面向 14 周岁以下儿童提供服务，也不会刻意收集未成年人的个人信息。由于日记数据默认保存在本机，未成年人在监护人指导下进行纯本地记录时，个人信息不会上传至开发者服务器。若监护人发现本机存有不适宜的位置或图片信息，可直接在应用内删除。</p>
 
-    <h2>六、政策更新与联系方式</h2>
+    <h2>六、地图与免责声明</h2>
+    <ul>
+      <li><strong>仅为个人足迹示意：</strong>「足迹地图」为离线内置的点阵可视化视图，仅用于呈现您本机日记记录位置的相对分布，不构成测绘、导航、路线规划或专业地理信息服务。</li>
+      <li><strong>不代表实际国界与区域属性：</strong>图中点阵与线条不作为实际国界、行政边界、领土归属、区域属性或任何法律用途的依据；如与自然资源主管部门公布的标准地图存在差异，一律以官方标准地图为准。应用界面不标注审图号，亦不宣称提供官方标准图件。</li>
+      <li><strong>数据权利与处理：</strong>底图点阵依据公开行政区划资料离线生成，相关地图数据的著作权及其他权利归原权利人所有，本应用不主张地图数据版权。如认为相关数据涉及权利问题，请联系 <a href="mailto:ranlove99@126.com">ranlove99@126.com</a> 核实处理。</li>
+    </ul>
+
+    <h2>七、政策更新与联系方式</h2>
     <p>当本政策发生实质性变更（如新增权限或新增联网功能）时，我们会更新本页顶部的更新日期并通过应用内或商店更新说明告知您。如果您对本隐私政策有任何疑问、意见或建议，或希望就个人信息保护事宜联系我们，请通过以下方式联系：</p>
     <ul>
       <li>开发者：王继齐</li>
@@ -79,7 +86,7 @@
 
     <div class="lang">
       <h1>Privacy Policy (English)</h1>
-      <div class="meta">App: Shiguang Diary (拾光手账日记) · Package: com.shiguangdiary.app<br>Developer: Wang Jiqi (王继齐) · Effective &amp; Last updated: December 24, 2026</div>
+      <div class="meta">App: Shiguang Diary (拾光手账日记) · Package: com.shiguangdiary.app<br>Developer: Wang Jiqi (王继齐) · Effective &amp; Last updated: December 25, 2026</div>
 
       <div class="note">Summary: Shiguang Diary is a fully offline, local-only journaling app. It does <strong>not</strong> declare <code>ohos.permission.INTERNET</code>, loads no online map tiles or POI services, and requires no account registration. No ads, no in-app purchases, and no third-party analytics or ad SDKs. Your diary entries, photos, moods, tags and locations are stored in an encrypted local database and the app sandbox on your device. The developer operates no servers.</div>
 
@@ -87,7 +94,7 @@
       <ul>
         <li><strong>Diary content (local only):</strong> Titles, text, moods, weather, tags, todos, folders and your nickname are stored solely in an encrypted on-device database.</li>
         <li><strong>Photos &amp; files (user-selected):</strong> Photos are added via the system Photo Picker (no photo-library permission required) and copied into the app sandbox. Backup export/import uses the system File Picker for locations you explicitly choose.</li>
-        <li><strong>Location (in-use only):</strong> When you tap "record current location" or open the location picker, the app obtains your coordinates via HarmonyOS Location Kit and resolves place names via system geocoding. Coordinates and place names are saved locally with your diary entry. The footprint page only linearly maps local coordinates into a "local relative-position schematic" (north up, no borders or administrative boundaries, not a geographic basemap) with no online map tiles and no upload. You can deny location permission and still write diaries or search places by keyword.</li>
+        <li><strong>Location (in-use only):</strong> When you tap "record current location" or open the location picker, the app obtains your coordinates via HarmonyOS Location Kit and resolves place names via system geocoding. Coordinates and place names are saved locally with your diary entry. The footprint page shows a built-in offline 2D/3D dot-matrix schematic of your diary locations. When choosing a location, you may use positioning/search or enter an optional manual note (notes without coordinates do not appear in the footprint view). Both the dot-matrix backdrop and markers are for personal footprint illustration only: they provide no surveying or navigation service and are not a basis for actual national borders, administrative jurisdiction, or regional attributes, with no online map tiles and no upload. You can deny location permission and still write diaries or search places by keyword.</li>
         <li><strong>Calendar (write-only for #todo):</strong> Only when you choose to sync lines starting with <code>#待办</code> to your calendar does the app write those todo events to the system calendar. We do not request permission to read your other calendar events.</li>
         <li><strong>App lock &amp; biometrics:</strong> PIN verification is done locally. Face/fingerprint unlock uses HarmonyOS system biometric authentication; the app receives only pass/fail results and never accesses biometric templates.</li>
         <li><strong>Distributed draft continuation:</strong> When you explicitly start or join a continuation session, draft fields are exchanged peer-to-peer via HarmonyOS soft bus between trusted devices signed into the same Huawei ID. Data does not pass through developer servers.</li>
@@ -115,7 +122,14 @@
       <h2>5. Children's Privacy</h2>
       <p>This app is intended for general journaling audiences and does not knowingly collect personal information from children under 14. Because entries stay on-device, local use does not upload children's entries to any developer server.</p>
 
-      <h2>6. Contact</h2>
+      <h2>6. Map &amp; Disclaimer</h2>
+      <ul>
+        <li><strong>Personal footprint illustration only:</strong> The footprint map is a built-in offline dot-matrix visualization of where your local diary entries were recorded. It provides no surveying, navigation, route planning, or professional geographic service.</li>
+        <li><strong>No basis for national borders or regional attributes:</strong> Dots and lines in this view do not establish actual national borders, administrative boundaries, territorial sovereignty, regional attributes, or any legal determination. In case of any difference, official standard maps published by natural-resources authorities prevail. No map review number is displayed and no official standard map document is claimed.</li>
+        <li><strong>Data rights &amp; takedown:</strong> The dot-matrix backdrop is generated offline from publicly available administrative division data; all map data copyrights and related rights remain with their respective owners. This app claims no copyright over map data. For any rights concern, please contact <a href="mailto:ranlove99@126.com">ranlove99@126.com</a> for prompt review.</li>
+      </ul>
+
+      <h2>7. Contact</h2>
       <p>Developer: Wang Jiqi (王继齐) · Email: <a href="mailto:ranlove99@126.com">ranlove99@126.com</a></p>
     </div>
   </div>
