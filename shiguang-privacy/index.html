@@ -26,9 +26,9 @@
 <div class="wrap">
   <div class="card">
     <h1>隐私政策</h1>
-    <div class="meta">应用名称：拾光手账日记 · 包名：com.shiguangdiary.app<br>开发者：王继齐 · 更新日期：2026年12月25日 · 生效日期：2026年12月25日</div>
+    <div class="meta">应用名称：拾光手账日记 · 包名：com.shiguangdiary.app<br>开发者：王继齐 · 更新日期：2026年12月27日 · 生效日期：2026年12月27日</div>
 
-    <div class="note">核心说明：本应用为<strong>纯本地离线单机应用</strong>，不声明网络访问权限（<code>ohos.permission.INTERNET</code>），不加载任何在线地图底图或联网 POI 服务，无需注册账号、无广告、无内购，不含任何第三方统计、广告或推送 SDK。您的日记正文、配图、心情、标签与位置均保存在设备本地加密数据库与应用沙箱中。开发者没有自有服务器，不收集、不上传您的日记内容。足迹地图以离线内置点阵示意呈现本机记录位置分布，不作为实际国界或区域属性依据；跨设备草稿续写仅在您主动发起时于同一华为账号的可信设备间点对点进行。</div>
+    <div class="note">核心说明：本应用为<strong>纯本地离线单机应用</strong>，不声明网络访问权限（<code>ohos.permission.INTERNET</code>），不加载任何在线地图底图或联网 POI 服务，无需注册账号、无广告、无内购，不含任何第三方统计、广告或推送 SDK。您的日记正文、配图、心情、标签与位置均保存在设备本地加密数据库与应用沙箱中。开发者没有自有服务器，不收集、不上传您的日记内容。足迹地图以离线内置点阵示意呈现本机记录位置分布，不作为实际国界或区域属性依据。</div>
 
     <p>本应用「拾光手账日记」（包名：<code>com.shiguangdiary.app</code>，以下简称“本应用”）由 <strong>王继齐</strong>（以下简称“开发者”或“我们”）开发并运营。我们重视您的隐私与个人信息安全，本政策说明您使用本应用时涉及的信息处理、权限使用、第三方服务与您的权利。</p>
 
@@ -39,7 +39,6 @@
       <li><strong>位置信息（仅使用时处理）：</strong>当您主动点击「记录位置」「使用当前位置」或进入位置选择面板时，本应用通过 HarmonyOS 系统定位能力（Location Kit）获取当前经纬度，并调用系统地理编码能力解析地点名称，经纬度与地点名仅作为日记属性保存在本地。您也可以不授予定位权限，改用关键字搜索地点或直接写无位置日记。足迹页面使用离线内置的 2D/3D 点阵示意视图展示本机日记位置分布；您选择位置时可使用定位/搜索地点，也可填写可选手动备注（仅填备注时不记录坐标）。点阵底图与标针仅作个人足迹示意，不提供测绘、导航服务，不作为实际国界、行政区划归属或区域属性依据；不加载在线底图、不联网、不对外上传。</li>
       <li><strong>日历事件（仅写入用户指定内容）：</strong>当您主动将日记中以 <code>#待办</code> 开头的行同步到系统日历时，本应用向您本机系统日历写入相应的待办事件。本应用仅申请写入日历权限，不读取您系统日历中的其他日程内容。</li>
       <li><strong>PIN 锁与生物识别：</strong>应用锁密码保存在本地用于校验解锁；人脸/指纹解锁调用 HarmonyOS 系统生物认证能力，本应用仅接收系统返回的认证结果（成功/失败），不接触、不采集、不存储任何指纹或面部特征原始数据。</li>
-      <li><strong>分布式草稿续写（用户主动发起）：</strong>「分布式续写」功能通过鸿蒙系统软总线能力，仅在您主动创建会话或输入会话 ID 加入会话时，在处于同一局域网/可信组网且登录同一华为账号的设备之间点对点传输您正在编辑的草稿字段，不经过开发者或第三方云端服务器。</li>
     </ul>
 
     <h2>二、网络连接与第三方服务说明</h2>
@@ -47,15 +46,13 @@
     <ul>
       <li><strong>系统定位与地理编码（HarmonyOS Location Kit）：</strong>仅在您主动使用定位或地点搜索时，调用操作系统提供的定位与地理编码能力获取当前坐标或地点名称；该类能力由操作系统统一提供，本应用不自行联网，也不将日记正文或位置数据上传至开发者服务器。</li>
       <li><strong>无第三方 SDK：</strong>本应用未集成任何第三方统计分析、广告、推送、崩溃上报、社交登录或支付 SDK，不向任何第三方共享、转让或公开披露您的个人信息。</li>
-      <li><strong>跨设备草稿续写：</strong>如您主动发起，草稿仅在同一华为账号可信设备间通过系统软总线点对点传输，不经服务器。</li>
     </ul>
 
     <h2>三、权限清单及用途对照</h2>
-    <p>本应用 <code>module.json5</code> 仅声明以下 4 项权限，均在您使用对应功能时生效，<strong>不含网络访问权限</strong>：</p>
+    <p>本应用 <code>module.json5</code> 仅声明以下 3 项权限，均在您使用对应功能时生效，<strong>不含网络访问权限</strong>：</p>
     <ul>
       <li><code>ohos.permission.LOCATION</code>、<code>ohos.permission.APPROXIMATELY_LOCATION</code>：在写日记、选择位置与足迹页中获取当前位置用于定位与地点名称解析（运行时授权，仅前台使用时）。拒绝后仍可正常记录、编辑、查看、备份日记。</li>
       <li><code>ohos.permission.WRITE_CALENDAR</code>：仅在您主动触发 <code>#待办</code> 同步系统日历时写入待办事件（运行时授权）。</li>
-      <li><code>ohos.permission.DISTRIBUTED_DATASYNC</code>：仅在您主动发起或加入「分布式续写」会话时，在同一华为账号可信设备间同步草稿（运行时授权）。</li>
     </ul>
     <p>您可随时在系统「设置 → 应用和元服务 → 拾光手账日记 → 权限管理」中撤回上述可撤销权限。撤回后对应定位或日历写入功能将无法使用，但不影响本地日记的记录、编辑、回顾与备份导出。</p>
 
@@ -86,7 +83,7 @@
 
     <div class="lang">
       <h1>Privacy Policy (English)</h1>
-      <div class="meta">App: Shiguang Diary (拾光手账日记) · Package: com.shiguangdiary.app<br>Developer: Wang Jiqi (王继齐) · Effective &amp; Last updated: December 25, 2026</div>
+      <div class="meta">App: Shiguang Diary (拾光手账日记) · Package: com.shiguangdiary.app<br>Developer: Wang Jiqi (王继齐) · Effective &amp; Last updated: December 27, 2026</div>
 
       <div class="note">Summary: Shiguang Diary is a fully offline, local-only journaling app. It does <strong>not</strong> declare <code>ohos.permission.INTERNET</code>, loads no online map tiles or POI services, and requires no account registration. No ads, no in-app purchases, and no third-party analytics or ad SDKs. Your diary entries, photos, moods, tags and locations are stored in an encrypted local database and the app sandbox on your device. The developer operates no servers.</div>
 
@@ -97,18 +94,16 @@
         <li><strong>Location (in-use only):</strong> When you tap "record current location" or open the location picker, the app obtains your coordinates via HarmonyOS Location Kit and resolves place names via system geocoding. Coordinates and place names are saved locally with your diary entry. The footprint page shows a built-in offline 2D/3D dot-matrix schematic of your diary locations. When choosing a location, you may use positioning/search or enter an optional manual note (notes without coordinates do not appear in the footprint view). Both the dot-matrix backdrop and markers are for personal footprint illustration only: they provide no surveying or navigation service and are not a basis for actual national borders, administrative jurisdiction, or regional attributes, with no online map tiles and no upload. You can deny location permission and still write diaries or search places by keyword.</li>
         <li><strong>Calendar (write-only for #todo):</strong> Only when you choose to sync lines starting with <code>#待办</code> to your calendar does the app write those todo events to the system calendar. We do not request permission to read your other calendar events.</li>
         <li><strong>App lock &amp; biometrics:</strong> PIN verification is done locally. Face/fingerprint unlock uses HarmonyOS system biometric authentication; the app receives only pass/fail results and never accesses biometric templates.</li>
-        <li><strong>Distributed draft continuation:</strong> When you explicitly start or join a continuation session, draft fields are exchanged peer-to-peer via HarmonyOS soft bus between trusted devices signed into the same Huawei ID. Data does not pass through developer servers.</li>
       </ul>
 
       <h2>2. No Network Access &amp; No Third-Party Services</h2>
       <p>The app <strong>does not declare <code>ohos.permission.INTERNET</code></strong> and integrates no Huawei Map Kit (Map Kit), online map tiles, or POI search SDK. It makes no outbound network requests to any server. System location and geocoding capabilities are provided by the operating system (HarmonyOS Location Kit); the app itself never uploads your diary text or location data to developer servers. The app integrates no third-party SDKs for ads, analytics, push, crash reporting, login, or payment.</p>
 
       <h2>3. Permission Mapping</h2>
-      <p>Only the following 4 permissions are declared — <strong>no network permission</strong>:</p>
+      <p>Only the following 3 permissions are declared — <strong>no network permission</strong>:</p>
       <ul>
         <li><code>ohos.permission.LOCATION</code>, <code>ohos.permission.APPROXIMATELY_LOCATION</code>: Current position for diary location tagging and place-name resolution (user-granted, foreground use only).</li>
         <li><code>ohos.permission.WRITE_CALENDAR</code>: Writing user-initiated #todo items to the system calendar (user-granted).</li>
-        <li><code>ohos.permission.DISTRIBUTED_DATASYNC</code>: Cross-device draft continuation initiated by you (user-granted).</li>
       </ul>
       <p>You may revoke these permissions anytime in system Settings &gt; Apps &gt; Shiguang Diary &gt; Permissions. Revocation disables only the corresponding location/calendar features and never affects local journaling.</p>
 
